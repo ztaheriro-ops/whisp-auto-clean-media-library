@@ -1,0 +1,89 @@
+.wsp-dashboard-intro {
+	margin: 15px 0;
+	font-size: 14px;
+	color: #555;
+}
+
+.wsp-scan-controls {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 20px 0;
+}
+
+.wsp-scan-status {
+	font-style: italic;
+	color: #666;
+}
+
+.wsp-scan-results {
+	margin-top: 20px;
+}
+
+.wsp-scan-results table {
+	margin-top: 10px;
+}
+
+.wsp-bulk-actions {
+	margin-top: 15px;
+}
+
+.wsp-quarantine-section {
+	margin-top: 30px;
+}
+
+.wsp-quarantine-list {
+	list-style: none;
+	margin: 10px 0;
+	padding: 0;
+}
+
+.wsp-quarantine-list li {
+	padding: 10px 12px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	margin-bottom: 6px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.wsp-file-path {
+	font-size: 12px;
+	color: #888;
+	font-family: monospace;
+}
+
+.wsp-recent-logs {
+	margin-top: 30px;
+	margin-bottom: 40px;
+}
+
+.wsp-settings-page .form-table th {
+	width: 220px;
+}
+
+.wsp-quarantine-actions {
+	display: flex;
+	gap: 6px;
+}
+
+.button.button-link-delete {
+	background: #d63638;
+	border-color: #d63638;
+	color: #fff;
+}
+
+.button.button-link-delete:hover {
+	background: #b32d2e;
+	border-color: #b32d2e;
+	color: #fff;
+}
+
+.button.button-link-delete:focus {
+	background: #b32d2e;
+	border-color: #8a2424;
+	color: #fff;
+	box-shadow: 0 0 0 1px #fff, 0 0 0 3px #b32d2e;
+}

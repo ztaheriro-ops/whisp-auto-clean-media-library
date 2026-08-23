@@ -1,0 +1,225 @@
+# Copyright (C) 2026 Z. Taheri
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Whisp - Auto Clean Media Library 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/whisp-auto-clean-media-library\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-23T19:49:11+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: whisp-auto-clean-media-library\n"
+
+#. Plugin Name of the plugin
+#: whisp-core.php
+#: admin/partials/wsp-admin-dashboard.php:12
+msgid "Whisp - Auto Clean Media Library"
+msgstr ""
+
+#. Description of the plugin
+#: whisp-core.php
+msgid "Removes unused media files to keep your WordPress library light, organized, and clutter‑free"
+msgstr ""
+
+#. Author of the plugin
+#: whisp-core.php
+msgid "Z. Taheri"
+msgstr ""
+
+#. Author URI of the plugin
+#: whisp-core.php
+msgid "https://profiles.wordpress.org/ztwpdeveloper"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:15
+msgid "Scan your media library to find unused files. Files found will be quarantined before permanent deletion, giving you time to review them."
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:20
+msgid "Start Scan"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:27
+msgid "Unused Files Found"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:35
+msgid "File"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:36
+msgid "Type"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:37
+#: admin/partials/wsp-admin-dashboard.php:126
+msgid "Size"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:38
+msgid "Uploaded"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:48
+msgid "Quarantine Selected"
+msgstr ""
+
+#. translators: %d: number of quarantined files
+#: admin/partials/wsp-admin-dashboard.php:60
+#, php-format
+msgid "Currently Quarantined (%d)"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:67
+msgid "No files are currently in quarantine."
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:73
+msgid "Select All"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:76
+msgid "Restore Selected"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:79
+msgid "Delete Selected Now"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:97
+msgid "Restore"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:104
+msgid "Delete Now"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:117
+msgid "Recent Activity"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:120
+msgid "No activity yet."
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:125
+msgid "File Path"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:127
+msgid "Action"
+msgstr ""
+
+#: admin/partials/wsp-admin-dashboard.php:128
+msgid "Date"
+msgstr ""
+
+#: admin/partials/wsp-settings-page.php:14
+msgid "Whisp Settings"
+msgstr ""
+
+#: admin/partials/wsp-settings-page.php:27
+msgid "Scan Frequency"
+msgstr ""
+
+#: admin/partials/wsp-settings-page.php:32
+msgid "Daily"
+msgstr ""
+
+#: admin/partials/wsp-settings-page.php:35
+msgid "Weekly"
+msgstr ""
+
+#: admin/partials/wsp-settings-page.php:39
+msgid "How often the plugin automatically scans the media library."
+msgstr ""
+
+#: admin/partials/wsp-settings-page.php:46
+msgid "Quarantine Period (days)"
+msgstr ""
+
+#: admin/partials/wsp-settings-page.php:59
+msgid "Number of days a file stays in quarantine before permanent deletion."
+msgstr ""
+
+#: admin/partials/wsp-settings-page.php:66
+msgid "Auto-Delete"
+msgstr ""
+
+#: admin/partials/wsp-settings-page.php:77
+msgid "Automatically quarantine files found during scheduled scans (without manual review)."
+msgstr ""
+
+#: admin/partials/wsp-settings-page.php:84
+msgid "Excluded Folders"
+msgstr ""
+
+#: admin/partials/wsp-settings-page.php:94
+msgid "One folder path per line. Files inside these folders will never be scanned or deleted."
+msgstr ""
+
+#: admin/partials/wsp-settings-page.php:101
+msgid "Save Settings"
+msgstr ""
+
+#: admin/wsp-admin.php:33
+msgid "Whisp Media Cleaner"
+msgstr ""
+
+#: admin/wsp-admin.php:34
+msgid "Whisp Cleaner"
+msgstr ""
+
+#: admin/wsp-admin.php:44
+#: admin/wsp-admin.php:45
+msgid "Settings"
+msgstr ""
+
+#: admin/wsp-admin.php:119
+#: admin/wsp-admin.php:131
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: admin/wsp-admin.php:152
+msgid "Security check failed."
+msgstr ""
+
+#: admin/wsp-admin.php:156
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: admin/wsp-admin.php:174
+msgid "Settings saved successfully."
+msgstr ""
+
+#: admin/wsp-admin.php:188
+#: admin/wsp-admin.php:211
+#: admin/wsp-admin.php:240
+#: admin/wsp-admin.php:268
+#: admin/wsp-admin.php:296
+#: admin/wsp-admin.php:324
+msgid "Permission denied."
+msgstr ""
+
+#: admin/wsp-admin.php:215
+#: admin/wsp-admin.php:272
+#: admin/wsp-admin.php:328
+msgid "No files selected."
+msgstr ""
+
+#: admin/wsp-admin.php:244
+#: admin/wsp-admin.php:300
+msgid "No file specified."
+msgstr ""
+
+#: admin/wsp-admin.php:255
+msgid "Failed to restore file."
+msgstr ""
+
+#: admin/wsp-admin.php:311
+msgid "Failed to delete file."
+msgstr ""
